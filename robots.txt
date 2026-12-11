@@ -1,0 +1,11 @@
+# robots.txt — 강북 프리미엄 아울렛
+# 배포 주소: https://choijeongkon.github.io/
+
+User-agent: *
+Allow: /
+
+# 네이버 검색 로봇(Yeti)
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://choijeongkon.github.io/sitemap.xml
